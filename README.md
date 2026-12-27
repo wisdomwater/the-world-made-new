@@ -2,10 +2,8 @@
 
 ## A 100-Day Journey into Wonder, Joy, and Divine Love
 
-Inspired by the writings of the seventeenth-century English mystic Thomas Traherne, this 100-day devotional invites readers to rediscover the wonder, beauty, and sacredness of ordinary existence. Through daily contemplative readings and breath prayers, we explore the recovery of childlike wonder, the transformation of desire, the abundance of creation, and the discovery of divine love in the world around us. Rather than seeking a different life, we learn to see the life we have with new eyes.
+A contemporary contemplative adaptation by Michael Collins, inspired by Thomas Traherne’s Centuries of Meditations. One hundred daily readings combine an original aphorism, reflective prose, and a simple inhale/exhale breath prayer, exploring childlike wonder, felicity, divine generosity, the education of desire, and joy shared through love.
 
-## Source
+Source: [Centuries of Meditations](https://archive.org/details/centuriesofmedit00trahuoft), Thomas Traherne, edited by Bertram Dobell (London: P. J. & A. E. Dobell, 1908).
 
-This devotional is based on Thomas Traherne's *Centuries of Meditations*, edited by Bertram Dobell and first published in 1908. The original work is in the public domain.
-
-[Centuries of Meditations — Internet Archive](https://archive.org/details/centuriesofmedit00trahuoft)
+Traherne is the original English author; Dobell is the editor. The contemporary reflections, aphorisms, prayers, and hundred-day arrangement belong to this adaptation and are not verbatim source quotations.

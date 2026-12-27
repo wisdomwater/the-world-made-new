@@ -1,0 +1,1433 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "preface": {
+      "contentId": "preface",
+      "summary": "The adapter discovers Traherne’s felicity as the art of receiving goodness, distinguishing enjoyment from possession and introducing the modern reflections and original breath prayers.",
+      "keywords": [
+        "Preface",
+        "Thomas Traherne",
+        "felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "attention"
+      ],
+      "readingMinutes": 8
+    },
+    "reading-001": {
+      "contentId": "reading-001",
+      "summary": "An open soul has room to receive the world's wonders.",
+      "keywords": [
+        "Day 1 - An Empty Book",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-002": {
+      "contentId": "reading-002",
+      "summary": "Life begins amid gifts before the child knows what to request.",
+      "keywords": [
+        "Day 2 - A Stranger in Paradise",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-003": {
+      "contentId": "reading-003",
+      "summary": "Delight can precede the concepts through which goodness is named.",
+      "keywords": [
+        "Day 3 - The First Light",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-004": {
+      "contentId": "reading-004",
+      "summary": "Renewed attention can recover a world obscured by familiarity.",
+      "keywords": [
+        "Day 4 - When Everything Was New",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-005": {
+      "contentId": "reading-005",
+      "summary": "Learning can deepen innocence rather than extinguish its insight.",
+      "keywords": [
+        "Day 5 - The Wisdom of Innocence",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-006": {
+      "contentId": "reading-006",
+      "summary": "Ordinary gifts retain their worth even when received every day.",
+      "keywords": [
+        "Day 6 - The Glory of Ordinary Things",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-007": {
+      "contentId": "reading-007",
+      "summary": "Enjoyment reaches treasures that ownership cannot contain.",
+      "keywords": [
+        "Day 7 - Before We Learned to Possess",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-008": {
+      "contentId": "reading-008",
+      "summary": "Pure attention notices goodness before asking about usefulness.",
+      "keywords": [
+        "Day 8 - The Purity of Sight",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-009": {
+      "contentId": "reading-009",
+      "summary": "Childhood memories can disclose a wisdom worth recovering.",
+      "keywords": [
+        "Day 9 - Childhood as a Teacher",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-010": {
+      "contentId": "reading-010",
+      "summary": "Childlike openness can coexist with mature understanding.",
+      "keywords": [
+        "Day 10 - Becoming a Little Child",
+        "Thomas Traherne",
+        "The Eyes of a Child"
+      ],
+      "themes": [
+        "attention",
+        "gratitude"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-011": {
+      "contentId": "reading-011",
+      "summary": "Social measures of wealth can conceal an already generous world.",
+      "keywords": [
+        "Day 11 - The Two Worlds",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-012": {
+      "contentId": "reading-012",
+      "summary": "The loss of wonder changes perception rather than creation's worth.",
+      "keywords": [
+        "Day 12 - The Loss of Wonder",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-013": {
+      "contentId": "reading-013",
+      "summary": "Outward comparisons can make a rich inheritance appear impoverished.",
+      "keywords": [
+        "Day 13 - The Poverty of Appearances",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-014": {
+      "contentId": "reading-014",
+      "summary": "Education can teach blindness as well as deepen understanding.",
+      "keywords": [
+        "Day 14 - The Education of Blindness",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-015": {
+      "contentId": "reading-015",
+      "summary": "False riches can consume the attention needed to enjoy freely given treasures.",
+      "keywords": [
+        "Day 15 - The Glitter of False Riches",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-016": {
+      "contentId": "reading-016",
+      "summary": "The pursuit of appearances can distract from substantial happiness.",
+      "keywords": [
+        "Day 16 - Among Dreams and Shadows",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-017": {
+      "contentId": "reading-017",
+      "summary": "Remembering ordinary goodness can bring a forgotten paradise nearer.",
+      "keywords": [
+        "Day 17 - The Forgotten Garden",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-018": {
+      "contentId": "reading-018",
+      "summary": "Restlessness may invite a search for an unrecognized good.",
+      "keywords": [
+        "Day 18 - The Restlessness Within",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-019": {
+      "contentId": "reading-019",
+      "summary": "Constant generosity can become invisible through familiarity.",
+      "keywords": [
+        "Day 19 - Blinded by the Light",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-020": {
+      "contentId": "reading-020",
+      "summary": "Awakening discovers a goodness that did not depend on being noticed.",
+      "keywords": [
+        "Day 20 - The Opening of Our Eyes",
+        "Thomas Traherne",
+        "The Paradise We Have Forgotten"
+      ],
+      "themes": [
+        "attention",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-021": {
+      "contentId": "reading-021",
+      "summary": "Human inheritance extends beyond what an individual owns.",
+      "keywords": [
+        "Day 21 - Heir of All Things",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-022": {
+      "contentId": "reading-022",
+      "summary": "Receiving the world as gift brings its underlying generosity into view.",
+      "keywords": [
+        "Day 22 - The World as Gift",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-023": {
+      "contentId": "reading-023",
+      "summary": "Another person's possessions can enrich life through shared enjoyment.",
+      "keywords": [
+        "Day 23 - Wealth Without Possession",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-024": {
+      "contentId": "reading-024",
+      "summary": "Unpriced treasures can exceed the worth of accumulated wealth.",
+      "keywords": [
+        "Day 24 - More Precious Than Gold",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-025": {
+      "contentId": "reading-025",
+      "summary": "A shared gift can still communicate personal love.",
+      "keywords": [
+        "Day 25 - The Sun Shines for You",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-026": {
+      "contentId": "reading-026",
+      "summary": "Creation sustains life through countless unnoticed forms of service.",
+      "keywords": [
+        "Day 26 - The Ministry of Creation",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-027": {
+      "contentId": "reading-027",
+      "summary": "Small things can invite attention to a larger goodness.",
+      "keywords": [
+        "Day 27 - The Beauty of the Small",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-028": {
+      "contentId": "reading-028",
+      "summary": "Inwardly received treasures differ from belongings that can be taken away.",
+      "keywords": [
+        "Day 28 - Riches That Cannot Be Taken",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-029": {
+      "contentId": "reading-029",
+      "summary": "Some forms of abundance grow through being shared.",
+      "keywords": [
+        "Day 29 - A Treasure Shared by All",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-030": {
+      "contentId": "reading-030",
+      "summary": "Creation is contemplated as an inheritance prepared for divine children.",
+      "keywords": [
+        "Day 30 - The Palace of God's Children",
+        "Thomas Traherne",
+        "Heirs of the World"
+      ],
+      "themes": [
+        "gratitude",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-031": {
+      "contentId": "reading-031",
+      "summary": "Recognizing the soul's dignity need not imply superiority over others.",
+      "keywords": [
+        "Day 31 - Know Your Own Greatness",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-032": {
+      "contentId": "reading-032",
+      "summary": "The divine image is explored through the capacity to love.",
+      "keywords": [
+        "Day 32 - The Image Within",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-033": {
+      "contentId": "reading-033",
+      "summary": "The soul's attention can embrace more than the body's immediate surroundings.",
+      "keywords": [
+        "Day 33 - Greater Than the Stars",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-034": {
+      "contentId": "reading-034",
+      "summary": "The senses offer ways to receive rather than merely consume creation.",
+      "keywords": [
+        "Day 34 - The Gift of the Senses",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-035": {
+      "contentId": "reading-035",
+      "summary": "Understanding can deepen what bodily sight first reveals.",
+      "keywords": [
+        "Day 35 - The Eye of the Understanding",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-036": {
+      "contentId": "reading-036",
+      "summary": "Knowledge and love make the world an inwardly received treasure.",
+      "keywords": [
+        "Day 36 - A World Within You",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-037": {
+      "contentId": "reading-037",
+      "summary": "Bodily limits can become occasions for discovering inward capacities.",
+      "keywords": [
+        "Day 37 - Made Greater by Being Small",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-038": {
+      "contentId": "reading-038",
+      "summary": "Thought can contemplate realities beyond its immediate physical boundaries.",
+      "keywords": [
+        "Day 38 - The Boundlessness of Thought",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-039": {
+      "contentId": "reading-039",
+      "summary": "The soul is pictured as a dwelling for divine presence.",
+      "keywords": [
+        "Day 39 - The Living Temple",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-040": {
+      "contentId": "reading-040",
+      "summary": "Unsatisfied finite desires open a reflection on the capacity for God.",
+      "keywords": [
+        "Day 40 - A Capacity for God",
+        "Thomas Traherne",
+        "The Infinite Soul"
+      ],
+      "themes": [
+        "divine-presence",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-041": {
+      "contentId": "reading-041",
+      "summary": "Affection can awaken before a person understands its object.",
+      "keywords": [
+        "Day 41 - The Unknown Beloved",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-042": {
+      "contentId": "reading-042",
+      "summary": "Deep longing may disclose a capacity for more substantial goodness.",
+      "keywords": [
+        "Day 42 - A Hunger for Infinity",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-043": {
+      "contentId": "reading-043",
+      "summary": "Deferring happiness can prevent enjoyment of what is already present.",
+      "keywords": [
+        "Day 43 - The Happiness Beyond the Horizon",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-044": {
+      "contentId": "reading-044",
+      "summary": "A change in understanding can reveal a treasure nearby.",
+      "keywords": [
+        "Day 44 - The Treasure Already Near",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-045": {
+      "contentId": "reading-045",
+      "summary": "Desire itself enables an appreciation that indifference cannot receive.",
+      "keywords": [
+        "Day 45 - The Gift of Want",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-046": {
+      "contentId": "reading-046",
+      "summary": "Desire may lose its way by resting on inadequate objects.",
+      "keywords": [
+        "Day 46 - When Desire Loses Its Way",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-047": {
+      "contentId": "reading-047",
+      "summary": "Wise affection attends to the worth of what it loves.",
+      "keywords": [
+        "Day 47 - The Proper Objects of Love",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-048": {
+      "contentId": "reading-048",
+      "summary": "Freedom directs desire toward goodness rather than abolishing it.",
+      "keywords": [
+        "Day 48 - The Freedom of the Passions",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-049": {
+      "contentId": "reading-049",
+      "summary": "Contentment can nourish growth without rejecting gifts already received.",
+      "keywords": [
+        "Day 49 - Contentment Without Indifference",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-050": {
+      "contentId": "reading-050",
+      "summary": "Finding a source of goodness transforms seeking into deeper enjoyment.",
+      "keywords": [
+        "Day 50 - The End of All Seeking",
+        "Thomas Traherne",
+        "The Education of Desire"
+      ],
+      "themes": [
+        "freedom",
+        "spiritual-growth"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-051": {
+      "contentId": "reading-051",
+      "summary": "The desire for true happiness is considered within spiritual purpose.",
+      "keywords": [
+        "Day 51 - Created for Happiness",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-052": {
+      "contentId": "reading-052",
+      "summary": "Wise enjoyment of gifts becomes an expression of devotion.",
+      "keywords": [
+        "Day 52 - The Holiness of Enjoyment",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-053": {
+      "contentId": "reading-053",
+      "summary": "Felicity begins with learning how to value things well.",
+      "keywords": [
+        "Day 53 - Learning to Prize Things",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-054": {
+      "contentId": "reading-054",
+      "summary": "Thought can turn outward abundance into inwardly appreciated wealth.",
+      "keywords": [
+        "Day 54 - The Art of Thinking Well",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-055": {
+      "contentId": "reading-055",
+      "summary": "The capacity for delight can be cultivated through attention and practice.",
+      "keywords": [
+        "Day 55 - The Discipline of Delight",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-056": {
+      "contentId": "reading-056",
+      "summary": "Happiness does not require an audience or public recognition.",
+      "keywords": [
+        "Day 56 - Happiness Needs No Audience",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-057": {
+      "contentId": "reading-057",
+      "summary": "An unrecognized good can remain worthy of a person's devotion.",
+      "keywords": [
+        "Day 57 - The Solitary Path",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-058": {
+      "contentId": "reading-058",
+      "summary": "Wisdom becomes fruitful when understanding changes the way one lives.",
+      "keywords": [
+        "Day 58 - Wisdom Made Living",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-059": {
+      "contentId": "reading-059",
+      "summary": "The soul's faculties grow through their thoughtful exercise.",
+      "keywords": [
+        "Day 59 - The Exercise of the Soul",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-060": {
+      "contentId": "reading-060",
+      "summary": "Contemplated goodness invites participation in a joyful life.",
+      "keywords": [
+        "Day 60 - A Life Full of Joy",
+        "Thomas Traherne",
+        "The Art of Felicity"
+      ],
+      "themes": [
+        "gratitude",
+        "ordinary-life"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-061": {
+      "contentId": "reading-061",
+      "summary": "Particular experiences of goodness point toward a generous source.",
+      "keywords": [
+        "Day 61 - The Fountain of Goodness",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-062": {
+      "contentId": "reading-062",
+      "summary": "Divine love is contemplated as preceding human capacity to return it.",
+      "keywords": [
+        "Day 62 - Love Before Our Beginning",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-063": {
+      "contentId": "reading-063",
+      "summary": "God's generosity is understood through delight in another's happiness.",
+      "keywords": [
+        "Day 63 - The God Who Delights in Giving",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-064": {
+      "contentId": "reading-064",
+      "summary": "Transforming love awakens dignity rather than diminishing the beloved.",
+      "keywords": [
+        "Day 64 - The Gentleness of Divine Love",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-065": {
+      "contentId": "reading-065",
+      "summary": "Reverence can grow from love rather than anticipation of harm.",
+      "keywords": [
+        "Day 65 - Beyond the God of Terror",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-066": {
+      "contentId": "reading-066",
+      "summary": "Divine giving is pictured as flowing from an inexhaustible abundance.",
+      "keywords": [
+        "Day 66 - The Overflowing Heart",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-067": {
+      "contentId": "reading-067",
+      "summary": "The Father's affection is contemplated as greater than any individual gift.",
+      "keywords": [
+        "Day 67 - The Love of the Father",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-068": {
+      "contentId": "reading-068",
+      "summary": "Christ makes divine affection visible in a life that invites imitation.",
+      "keywords": [
+        "Day 68 - The Beloved Son",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-069": {
+      "contentId": "reading-069",
+      "summary": "Inward love can transform the way the world is perceived.",
+      "keywords": [
+        "Day 69 - Love Dwelling Within",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-070": {
+      "contentId": "reading-070",
+      "summary": "Appreciating a gift can lead toward affection for its giver.",
+      "keywords": [
+        "Day 70 - The Giver in Every Gift",
+        "Thomas Traherne",
+        "The Generosity of God"
+      ],
+      "themes": [
+        "love",
+        "grace"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-071": {
+      "contentId": "reading-071",
+      "summary": "Sin is explored as damage to goodness and the capacity for happiness.",
+      "keywords": [
+        "Day 71 - The Wound of the Soul",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-072": {
+      "contentId": "reading-072",
+      "summary": "Spiritual exile can coexist with an unrecognized abundance of gifts.",
+      "keywords": [
+        "Day 72 - Exiled from Delight",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-073": {
+      "contentId": "reading-073",
+      "summary": "The prodigal heart rediscovers the generosity of a neglected home.",
+      "keywords": [
+        "Day 73 - The Prodigal Heart",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-074": {
+      "contentId": "reading-074",
+      "summary": "Divine goodness continually offers occasions for return.",
+      "keywords": [
+        "Day 74 - The God Who Pursues Us",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-075": {
+      "contentId": "reading-075",
+      "summary": "Revelation awakens recognition of a previously unnoticed inheritance.",
+      "keywords": [
+        "Day 75 - The Gift of Revelation",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-076": {
+      "contentId": "reading-076",
+      "summary": "The cross is contemplated as divine love meeting a moment of suffering.",
+      "keywords": [
+        "Day 76 - The Center of Eternity",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-077": {
+      "contentId": "reading-077",
+      "summary": "Grace restores desire's capacity for substantial goodness.",
+      "keywords": [
+        "Day 77 - The Healing of Desire",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-078": {
+      "contentId": "reading-078",
+      "summary": "Restoration includes renewed joy as well as recovery from loss.",
+      "keywords": [
+        "Day 78 - The Recovery of Joy",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-079": {
+      "contentId": "reading-079",
+      "summary": "Christ's life is considered as an inwardly expressed reality.",
+      "keywords": [
+        "Day 79 - Christ Within the Soul",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-080": {
+      "contentId": "reading-080",
+      "summary": "Paradise is pictured through renewed perception and affection.",
+      "keywords": [
+        "Day 80 - Paradise Restored",
+        "Thomas Traherne",
+        "The Restoration of Paradise"
+      ],
+      "themes": [
+        "grace",
+        "hope"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-081": {
+      "contentId": "reading-081",
+      "summary": "Other people are treasured as souls capable of reciprocal love.",
+      "keywords": [
+        "Day 81 - Souls as Living Jewels",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-082": {
+      "contentId": "reading-082",
+      "summary": "Another person's flourishing can enlarge one's own happiness.",
+      "keywords": [
+        "Day 82 - The Happiness of Another",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-083": {
+      "contentId": "reading-083",
+      "summary": "Generosity can multiply a wealth that possession alone cannot secure.",
+      "keywords": [
+        "Day 83 - A Wealth That Multiplies",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-084": {
+      "contentId": "reading-084",
+      "summary": "Meekness releases the need for another person's inferiority.",
+      "keywords": [
+        "Day 84 - The Freedom of Meekness",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-085": {
+      "contentId": "reading-085",
+      "summary": "Friendship desires the other's fuller happiness rather than mere companionship.",
+      "keywords": [
+        "Day 85 - The Generosity of Friendship",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-086": {
+      "contentId": "reading-086",
+      "summary": "Envy gives way when another's excellence becomes a shared delight.",
+      "keywords": [
+        "Day 86 - The End of Envy",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-087": {
+      "contentId": "reading-087",
+      "summary": "Giving offers the joy of helping goodness arise in another life.",
+      "keywords": [
+        "Day 87 - More Blessed to Give",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-088": {
+      "contentId": "reading-088",
+      "summary": "Love preserves goodwill when its immediate pleasures become difficult.",
+      "keywords": [
+        "Day 88 - Love Under Trial",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-089": {
+      "contentId": "reading-089",
+      "summary": "Communion widens happiness through relationship while preserving individuality.",
+      "keywords": [
+        "Day 89 - The Communion of Souls",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-090": {
+      "contentId": "reading-090",
+      "summary": "A recipient of love can become a gift to others.",
+      "keywords": [
+        "Day 90 - Becoming a Gift",
+        "Thomas Traherne",
+        "The Life of Love"
+      ],
+      "themes": [
+        "love",
+        "community"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-091": {
+      "contentId": "reading-091",
+      "summary": "The soul's dwelling is contemplated within divine presence.",
+      "keywords": [
+        "Day 91 - The Eternal Dwelling Place",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-092": {
+      "contentId": "reading-092",
+      "summary": "Infinity is approached as a present mystery rather than a distant destination.",
+      "keywords": [
+        "Day 92 - Surrounded by Infinity",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-093": {
+      "contentId": "reading-093",
+      "summary": "Eternity is considered in relation to present existence.",
+      "keywords": [
+        "Day 93 - The Nearness of Eternity",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-094": {
+      "contentId": "reading-094",
+      "summary": "The soul can receive wisdom and beauty from other ages.",
+      "keywords": [
+        "Day 94 - All Ages Within the Soul",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-095": {
+      "contentId": "reading-095",
+      "summary": "Unawareness is distinguished from absence of divine presence.",
+      "keywords": [
+        "Day 95 - The Hidden Presence",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-096": {
+      "contentId": "reading-096",
+      "summary": "Earthly goodness can offer a foretaste of heavenly life.",
+      "keywords": [
+        "Day 96 - Heaven and Earth Made One",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-097": {
+      "contentId": "reading-097",
+      "summary": "Love's fulfillment includes rejoicing in the blessedness of others.",
+      "keywords": [
+        "Day 97 - The Fulfillment of Love",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-098": {
+      "contentId": "reading-098",
+      "summary": "Divine communion is pictured as reciprocal indwelling.",
+      "keywords": [
+        "Day 98 - God in Us and We in God",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-099": {
+      "contentId": "reading-099",
+      "summary": "Felicity rests in a goodness that exceeds exhaustive understanding.",
+      "keywords": [
+        "Day 99 - The Endless Enjoyment of God",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "reading-100": {
+      "contentId": "reading-100",
+      "summary": "Renewed love makes a familiar world newly received.",
+      "keywords": [
+        "Day 100 - The World Made New",
+        "Thomas Traherne",
+        "At Home in Eternity"
+      ],
+      "themes": [
+        "divine-presence",
+        "love"
+      ],
+      "readingMinutes": 2
+    },
+    "epilogue": {
+      "contentId": "epilogue",
+      "summary": "A personal closing reflection explores rest without earning it, growth arising from delight, and happiness enlarged by another’s flourishing, returning felicity to ordinary unfinished life.",
+      "keywords": [
+        "Epilogue",
+        "Thomas Traherne",
+        "felicity"
+      ],
+      "themes": [
+        "ordinary-life",
+        "community"
+      ],
+      "readingMinutes": 10
+    }
+  }
+}

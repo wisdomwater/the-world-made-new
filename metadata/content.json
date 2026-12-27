@@ -1,0 +1,1920 @@
+{
+  "schemaVersion": 1,
+  "content": [
+    {
+      "id": "copyright-print",
+      "path": "copyright.md",
+      "type": "copyright",
+      "title": "Copyright (print)",
+      "includeIn": [
+        "pdf",
+        "paperback"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "copyright-digital",
+      "path": "copyright-epub.md",
+      "type": "copyright",
+      "title": "Copyright (digital)",
+      "includeIn": [
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "preface",
+      "path": "preface.md",
+      "type": "preface",
+      "title": "Preface",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    },
+    {
+      "id": "section-01",
+      "path": "chapters/000.md",
+      "type": "chapter",
+      "title": "The Eyes of a Child",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-001",
+      "path": "chapters/001.md",
+      "type": "devotional",
+      "title": "Day 1 - An Empty Book",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 1
+    },
+    {
+      "id": "reading-002",
+      "path": "chapters/002.md",
+      "type": "devotional",
+      "title": "Day 2 - A Stranger in Paradise",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 2
+    },
+    {
+      "id": "reading-003",
+      "path": "chapters/003.md",
+      "type": "devotional",
+      "title": "Day 3 - The First Light",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 3
+    },
+    {
+      "id": "reading-004",
+      "path": "chapters/004.md",
+      "type": "devotional",
+      "title": "Day 4 - When Everything Was New",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 4
+    },
+    {
+      "id": "reading-005",
+      "path": "chapters/005.md",
+      "type": "devotional",
+      "title": "Day 5 - The Wisdom of Innocence",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 5
+    },
+    {
+      "id": "reading-006",
+      "path": "chapters/006.md",
+      "type": "devotional",
+      "title": "Day 6 - The Glory of Ordinary Things",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 6
+    },
+    {
+      "id": "reading-007",
+      "path": "chapters/007.md",
+      "type": "devotional",
+      "title": "Day 7 - Before We Learned to Possess",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 7
+    },
+    {
+      "id": "reading-008",
+      "path": "chapters/008.md",
+      "type": "devotional",
+      "title": "Day 8 - The Purity of Sight",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 8
+    },
+    {
+      "id": "reading-009",
+      "path": "chapters/009.md",
+      "type": "devotional",
+      "title": "Day 9 - Childhood as a Teacher",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 9
+    },
+    {
+      "id": "reading-010",
+      "path": "chapters/010.md",
+      "type": "devotional",
+      "title": "Day 10 - Becoming a Little Child",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Eyes of a Child",
+      "day": 10
+    },
+    {
+      "id": "section-02",
+      "path": "chapters/010a.md",
+      "type": "chapter",
+      "title": "The Paradise We Have Forgotten",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-011",
+      "path": "chapters/011.md",
+      "type": "devotional",
+      "title": "Day 11 - The Two Worlds",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 11
+    },
+    {
+      "id": "reading-012",
+      "path": "chapters/012.md",
+      "type": "devotional",
+      "title": "Day 12 - The Loss of Wonder",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 12
+    },
+    {
+      "id": "reading-013",
+      "path": "chapters/013.md",
+      "type": "devotional",
+      "title": "Day 13 - The Poverty of Appearances",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 13
+    },
+    {
+      "id": "reading-014",
+      "path": "chapters/014.md",
+      "type": "devotional",
+      "title": "Day 14 - The Education of Blindness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 14
+    },
+    {
+      "id": "reading-015",
+      "path": "chapters/015.md",
+      "type": "devotional",
+      "title": "Day 15 - The Glitter of False Riches",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 15
+    },
+    {
+      "id": "reading-016",
+      "path": "chapters/016.md",
+      "type": "devotional",
+      "title": "Day 16 - Among Dreams and Shadows",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 16
+    },
+    {
+      "id": "reading-017",
+      "path": "chapters/017.md",
+      "type": "devotional",
+      "title": "Day 17 - The Forgotten Garden",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 17
+    },
+    {
+      "id": "reading-018",
+      "path": "chapters/018.md",
+      "type": "devotional",
+      "title": "Day 18 - The Restlessness Within",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 18
+    },
+    {
+      "id": "reading-019",
+      "path": "chapters/019.md",
+      "type": "devotional",
+      "title": "Day 19 - Blinded by the Light",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 19
+    },
+    {
+      "id": "reading-020",
+      "path": "chapters/020.md",
+      "type": "devotional",
+      "title": "Day 20 - The Opening of Our Eyes",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Paradise We Have Forgotten",
+      "day": 20
+    },
+    {
+      "id": "section-03",
+      "path": "chapters/020a.md",
+      "type": "chapter",
+      "title": "Heirs of the World",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-021",
+      "path": "chapters/021.md",
+      "type": "devotional",
+      "title": "Day 21 - Heir of All Things",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 21
+    },
+    {
+      "id": "reading-022",
+      "path": "chapters/022.md",
+      "type": "devotional",
+      "title": "Day 22 - The World as Gift",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 22
+    },
+    {
+      "id": "reading-023",
+      "path": "chapters/023.md",
+      "type": "devotional",
+      "title": "Day 23 - Wealth Without Possession",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 23
+    },
+    {
+      "id": "reading-024",
+      "path": "chapters/024.md",
+      "type": "devotional",
+      "title": "Day 24 - More Precious Than Gold",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 24
+    },
+    {
+      "id": "reading-025",
+      "path": "chapters/025.md",
+      "type": "devotional",
+      "title": "Day 25 - The Sun Shines for You",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 25
+    },
+    {
+      "id": "reading-026",
+      "path": "chapters/026.md",
+      "type": "devotional",
+      "title": "Day 26 - The Ministry of Creation",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 26
+    },
+    {
+      "id": "reading-027",
+      "path": "chapters/027.md",
+      "type": "devotional",
+      "title": "Day 27 - The Beauty of the Small",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 27
+    },
+    {
+      "id": "reading-028",
+      "path": "chapters/028.md",
+      "type": "devotional",
+      "title": "Day 28 - Riches That Cannot Be Taken",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 28
+    },
+    {
+      "id": "reading-029",
+      "path": "chapters/029.md",
+      "type": "devotional",
+      "title": "Day 29 - A Treasure Shared by All",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 29
+    },
+    {
+      "id": "reading-030",
+      "path": "chapters/030.md",
+      "type": "devotional",
+      "title": "Day 30 - The Palace of God's Children",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "Heirs of the World",
+      "day": 30
+    },
+    {
+      "id": "section-04",
+      "path": "chapters/030a.md",
+      "type": "chapter",
+      "title": "The Infinite Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-031",
+      "path": "chapters/031.md",
+      "type": "devotional",
+      "title": "Day 31 - Know Your Own Greatness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 31
+    },
+    {
+      "id": "reading-032",
+      "path": "chapters/032.md",
+      "type": "devotional",
+      "title": "Day 32 - The Image Within",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 32
+    },
+    {
+      "id": "reading-033",
+      "path": "chapters/033.md",
+      "type": "devotional",
+      "title": "Day 33 - Greater Than the Stars",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 33
+    },
+    {
+      "id": "reading-034",
+      "path": "chapters/034.md",
+      "type": "devotional",
+      "title": "Day 34 - The Gift of the Senses",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 34
+    },
+    {
+      "id": "reading-035",
+      "path": "chapters/035.md",
+      "type": "devotional",
+      "title": "Day 35 - The Eye of the Understanding",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 35
+    },
+    {
+      "id": "reading-036",
+      "path": "chapters/036.md",
+      "type": "devotional",
+      "title": "Day 36 - A World Within You",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 36
+    },
+    {
+      "id": "reading-037",
+      "path": "chapters/037.md",
+      "type": "devotional",
+      "title": "Day 37 - Made Greater by Being Small",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 37
+    },
+    {
+      "id": "reading-038",
+      "path": "chapters/038.md",
+      "type": "devotional",
+      "title": "Day 38 - The Boundlessness of Thought",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 38
+    },
+    {
+      "id": "reading-039",
+      "path": "chapters/039.md",
+      "type": "devotional",
+      "title": "Day 39 - The Living Temple",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 39
+    },
+    {
+      "id": "reading-040",
+      "path": "chapters/040.md",
+      "type": "devotional",
+      "title": "Day 40 - A Capacity for God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Infinite Soul",
+      "day": 40
+    },
+    {
+      "id": "section-05",
+      "path": "chapters/040a.md",
+      "type": "chapter",
+      "title": "The Education of Desire",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-041",
+      "path": "chapters/041.md",
+      "type": "devotional",
+      "title": "Day 41 - The Unknown Beloved",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 41
+    },
+    {
+      "id": "reading-042",
+      "path": "chapters/042.md",
+      "type": "devotional",
+      "title": "Day 42 - A Hunger for Infinity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 42
+    },
+    {
+      "id": "reading-043",
+      "path": "chapters/043.md",
+      "type": "devotional",
+      "title": "Day 43 - The Happiness Beyond the Horizon",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 43
+    },
+    {
+      "id": "reading-044",
+      "path": "chapters/044.md",
+      "type": "devotional",
+      "title": "Day 44 - The Treasure Already Near",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 44
+    },
+    {
+      "id": "reading-045",
+      "path": "chapters/045.md",
+      "type": "devotional",
+      "title": "Day 45 - The Gift of Want",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 45
+    },
+    {
+      "id": "reading-046",
+      "path": "chapters/046.md",
+      "type": "devotional",
+      "title": "Day 46 - When Desire Loses Its Way",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 46
+    },
+    {
+      "id": "reading-047",
+      "path": "chapters/047.md",
+      "type": "devotional",
+      "title": "Day 47 - The Proper Objects of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 47
+    },
+    {
+      "id": "reading-048",
+      "path": "chapters/048.md",
+      "type": "devotional",
+      "title": "Day 48 - The Freedom of the Passions",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 48
+    },
+    {
+      "id": "reading-049",
+      "path": "chapters/049.md",
+      "type": "devotional",
+      "title": "Day 49 - Contentment Without Indifference",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 49
+    },
+    {
+      "id": "reading-050",
+      "path": "chapters/050.md",
+      "type": "devotional",
+      "title": "Day 50 - The End of All Seeking",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Education of Desire",
+      "day": 50
+    },
+    {
+      "id": "section-06",
+      "path": "chapters/050a.md",
+      "type": "chapter",
+      "title": "The Art of Felicity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-051",
+      "path": "chapters/051.md",
+      "type": "devotional",
+      "title": "Day 51 - Created for Happiness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 51
+    },
+    {
+      "id": "reading-052",
+      "path": "chapters/052.md",
+      "type": "devotional",
+      "title": "Day 52 - The Holiness of Enjoyment",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 52
+    },
+    {
+      "id": "reading-053",
+      "path": "chapters/053.md",
+      "type": "devotional",
+      "title": "Day 53 - Learning to Prize Things",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 53
+    },
+    {
+      "id": "reading-054",
+      "path": "chapters/054.md",
+      "type": "devotional",
+      "title": "Day 54 - The Art of Thinking Well",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 54
+    },
+    {
+      "id": "reading-055",
+      "path": "chapters/055.md",
+      "type": "devotional",
+      "title": "Day 55 - The Discipline of Delight",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 55
+    },
+    {
+      "id": "reading-056",
+      "path": "chapters/056.md",
+      "type": "devotional",
+      "title": "Day 56 - Happiness Needs No Audience",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 56
+    },
+    {
+      "id": "reading-057",
+      "path": "chapters/057.md",
+      "type": "devotional",
+      "title": "Day 57 - The Solitary Path",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 57
+    },
+    {
+      "id": "reading-058",
+      "path": "chapters/058.md",
+      "type": "devotional",
+      "title": "Day 58 - Wisdom Made Living",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 58
+    },
+    {
+      "id": "reading-059",
+      "path": "chapters/059.md",
+      "type": "devotional",
+      "title": "Day 59 - The Exercise of the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 59
+    },
+    {
+      "id": "reading-060",
+      "path": "chapters/060.md",
+      "type": "devotional",
+      "title": "Day 60 - A Life Full of Joy",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Art of Felicity",
+      "day": 60
+    },
+    {
+      "id": "section-07",
+      "path": "chapters/060a.md",
+      "type": "chapter",
+      "title": "The Generosity of God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-061",
+      "path": "chapters/061.md",
+      "type": "devotional",
+      "title": "Day 61 - The Fountain of Goodness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 61
+    },
+    {
+      "id": "reading-062",
+      "path": "chapters/062.md",
+      "type": "devotional",
+      "title": "Day 62 - Love Before Our Beginning",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 62
+    },
+    {
+      "id": "reading-063",
+      "path": "chapters/063.md",
+      "type": "devotional",
+      "title": "Day 63 - The God Who Delights in Giving",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 63
+    },
+    {
+      "id": "reading-064",
+      "path": "chapters/064.md",
+      "type": "devotional",
+      "title": "Day 64 - The Gentleness of Divine Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 64
+    },
+    {
+      "id": "reading-065",
+      "path": "chapters/065.md",
+      "type": "devotional",
+      "title": "Day 65 - Beyond the God of Terror",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 65
+    },
+    {
+      "id": "reading-066",
+      "path": "chapters/066.md",
+      "type": "devotional",
+      "title": "Day 66 - The Overflowing Heart",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 66
+    },
+    {
+      "id": "reading-067",
+      "path": "chapters/067.md",
+      "type": "devotional",
+      "title": "Day 67 - The Love of the Father",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 67
+    },
+    {
+      "id": "reading-068",
+      "path": "chapters/068.md",
+      "type": "devotional",
+      "title": "Day 68 - The Beloved Son",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 68
+    },
+    {
+      "id": "reading-069",
+      "path": "chapters/069.md",
+      "type": "devotional",
+      "title": "Day 69 - Love Dwelling Within",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 69
+    },
+    {
+      "id": "reading-070",
+      "path": "chapters/070.md",
+      "type": "devotional",
+      "title": "Day 70 - The Giver in Every Gift",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Generosity of God",
+      "day": 70
+    },
+    {
+      "id": "section-08",
+      "path": "chapters/070a.md",
+      "type": "chapter",
+      "title": "The Restoration of Paradise",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-071",
+      "path": "chapters/071.md",
+      "type": "devotional",
+      "title": "Day 71 - The Wound of the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 71
+    },
+    {
+      "id": "reading-072",
+      "path": "chapters/072.md",
+      "type": "devotional",
+      "title": "Day 72 - Exiled from Delight",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 72
+    },
+    {
+      "id": "reading-073",
+      "path": "chapters/073.md",
+      "type": "devotional",
+      "title": "Day 73 - The Prodigal Heart",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 73
+    },
+    {
+      "id": "reading-074",
+      "path": "chapters/074.md",
+      "type": "devotional",
+      "title": "Day 74 - The God Who Pursues Us",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 74
+    },
+    {
+      "id": "reading-075",
+      "path": "chapters/075.md",
+      "type": "devotional",
+      "title": "Day 75 - The Gift of Revelation",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 75
+    },
+    {
+      "id": "reading-076",
+      "path": "chapters/076.md",
+      "type": "devotional",
+      "title": "Day 76 - The Center of Eternity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 76
+    },
+    {
+      "id": "reading-077",
+      "path": "chapters/077.md",
+      "type": "devotional",
+      "title": "Day 77 - The Healing of Desire",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 77
+    },
+    {
+      "id": "reading-078",
+      "path": "chapters/078.md",
+      "type": "devotional",
+      "title": "Day 78 - The Recovery of Joy",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 78
+    },
+    {
+      "id": "reading-079",
+      "path": "chapters/079.md",
+      "type": "devotional",
+      "title": "Day 79 - Christ Within the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 79
+    },
+    {
+      "id": "reading-080",
+      "path": "chapters/080.md",
+      "type": "devotional",
+      "title": "Day 80 - Paradise Restored",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Restoration of Paradise",
+      "day": 80
+    },
+    {
+      "id": "section-09",
+      "path": "chapters/080a.md",
+      "type": "chapter",
+      "title": "The Life of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-081",
+      "path": "chapters/081.md",
+      "type": "devotional",
+      "title": "Day 81 - Souls as Living Jewels",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 81
+    },
+    {
+      "id": "reading-082",
+      "path": "chapters/082.md",
+      "type": "devotional",
+      "title": "Day 82 - The Happiness of Another",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 82
+    },
+    {
+      "id": "reading-083",
+      "path": "chapters/083.md",
+      "type": "devotional",
+      "title": "Day 83 - A Wealth That Multiplies",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 83
+    },
+    {
+      "id": "reading-084",
+      "path": "chapters/084.md",
+      "type": "devotional",
+      "title": "Day 84 - The Freedom of Meekness",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 84
+    },
+    {
+      "id": "reading-085",
+      "path": "chapters/085.md",
+      "type": "devotional",
+      "title": "Day 85 - The Generosity of Friendship",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 85
+    },
+    {
+      "id": "reading-086",
+      "path": "chapters/086.md",
+      "type": "devotional",
+      "title": "Day 86 - The End of Envy",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 86
+    },
+    {
+      "id": "reading-087",
+      "path": "chapters/087.md",
+      "type": "devotional",
+      "title": "Day 87 - More Blessed to Give",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 87
+    },
+    {
+      "id": "reading-088",
+      "path": "chapters/088.md",
+      "type": "devotional",
+      "title": "Day 88 - Love Under Trial",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 88
+    },
+    {
+      "id": "reading-089",
+      "path": "chapters/089.md",
+      "type": "devotional",
+      "title": "Day 89 - The Communion of Souls",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 89
+    },
+    {
+      "id": "reading-090",
+      "path": "chapters/090.md",
+      "type": "devotional",
+      "title": "Day 90 - Becoming a Gift",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "The Life of Love",
+      "day": 90
+    },
+    {
+      "id": "section-10",
+      "path": "chapters/090a.md",
+      "type": "chapter",
+      "title": "At Home in Eternity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": false,
+      "dailyEligible": false
+    },
+    {
+      "id": "reading-091",
+      "path": "chapters/091.md",
+      "type": "devotional",
+      "title": "Day 91 - The Eternal Dwelling Place",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 91
+    },
+    {
+      "id": "reading-092",
+      "path": "chapters/092.md",
+      "type": "devotional",
+      "title": "Day 92 - Surrounded by Infinity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 92
+    },
+    {
+      "id": "reading-093",
+      "path": "chapters/093.md",
+      "type": "devotional",
+      "title": "Day 93 - The Nearness of Eternity",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 93
+    },
+    {
+      "id": "reading-094",
+      "path": "chapters/094.md",
+      "type": "devotional",
+      "title": "Day 94 - All Ages Within the Soul",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 94
+    },
+    {
+      "id": "reading-095",
+      "path": "chapters/095.md",
+      "type": "devotional",
+      "title": "Day 95 - The Hidden Presence",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 95
+    },
+    {
+      "id": "reading-096",
+      "path": "chapters/096.md",
+      "type": "devotional",
+      "title": "Day 96 - Heaven and Earth Made One",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 96
+    },
+    {
+      "id": "reading-097",
+      "path": "chapters/097.md",
+      "type": "devotional",
+      "title": "Day 97 - The Fulfillment of Love",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 97
+    },
+    {
+      "id": "reading-098",
+      "path": "chapters/098.md",
+      "type": "devotional",
+      "title": "Day 98 - God in Us and We in God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 98
+    },
+    {
+      "id": "reading-099",
+      "path": "chapters/099.md",
+      "type": "devotional",
+      "title": "Day 99 - The Endless Enjoyment of God",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 99
+    },
+    {
+      "id": "reading-100",
+      "path": "chapters/100.md",
+      "type": "devotional",
+      "title": "Day 100 - The World Made New",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": true,
+      "section": "At Home in Eternity",
+      "day": 100
+    },
+    {
+      "id": "epilogue",
+      "path": "epilogue.md",
+      "type": "epilogue",
+      "title": "Epilogue",
+      "includeIn": [
+        "pdf",
+        "paperback",
+        "epub",
+        "docx",
+        "md"
+      ],
+      "searchable": true,
+      "dailyEligible": false
+    }
+  ],
+  "excluded": [
+    {
+      "path": "README.md",
+      "reason": "Repository introduction, not manuscript content."
+    },
+    {
+      "path": "back-cover.md",
+      "reason": "Cover copy, not a manuscript input."
+    }
+  ]
+}
